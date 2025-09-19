@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "preserveConstEnums": true,
+        "strictNullChecks": true,
+        "sourceMap": true,
+        "allowJs": true,
+        "target": "ES2015",
+        "outDir": ".build",
+        "moduleResolution": "node",
+        "lib": [
+            "es2015",
+            "DOM",
+            "ESNext"
+        ],
+        "rootDir": "./",
+        "noImplicitAny": false,
+        "esModuleInterop": true,
+        "resolveJsonModule": true,
+        "module": "commonjs"
+    }
+}
